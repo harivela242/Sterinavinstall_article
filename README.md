@@ -14,7 +14,6 @@ The system uses **MediaPipe** for real-time hand landmark detection and translat
 |---|---|
 | Index Finger Up | Cursor Move |
 | Index + Middle Fingers (pinch) | Left Click |
-| Index + Thumb Pinch (hold) | Left-Click Drag (Move Slice) |
 | Index + Middle + Ring Fingers Up | Scroll Mode |
 | Two Hands (spread / contract) | Zoom In / Zoom Out |
 | Pinky Finger Only Up | Voice Typing Mode |
