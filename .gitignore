@@ -1,0 +1,30 @@
+# PyInstaller build artefacts
+build/
+dist/
+*.spec.bak
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binary / media files
+Animation video.mp4
+
+# Distribution executable (too large for GitHub)
+dist/Ster-I-Nav.exe
